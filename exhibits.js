@@ -2,7 +2,6 @@
 const exhibitsLinks={
   chang:'https://www.bloomsbury.com/us/bad-samaritans-9781596915985/',
   kalecki:'https://doi.org/10.1111/j.1467-923X.1943.tb01016.x',
-  booking:'https://commission.europa.eu/system/files/2019-12/eu-wide_commitments_proposed_by_booking.com_.pdf',
   mystery:'https://www.ebay.com/itm/127456406000',
   power:'https://www.brandsmartusa.com/products/toys-scooters-drones-toys-games-puzzles-40-count-power-pack',
   report:'https://www.gamesindustry.biz/new-york-sues-valve-over-loot-boxes-alleges-gambling-law-violations',
@@ -45,7 +44,7 @@ function valveCase(){
   <small>This comparison examines the February complaint and March response. Both describe a party’s position in the dispute.</small></details></section>`;
 }
 function documentarySources(){
-  return `<h3>Course readings and the hotel ranking example</h3><ul><li>Ha-Joon Chang. <em>Bad Samaritans</em>. Bloomsbury Press, 2008, pp. 21, 24–25. ${exhibitLink('chang','Publisher record.')}</li><li>Michał Kalecki. “Political Aspects of Full Employment.” <em>The Political Quarterly</em>, vol. 14, 1943, pp. 322–30. ${exhibitLink('kalecki','Article.')}</li><li>Booking.com. Commitments to the EU Consumer Protection Cooperation network, 2019. ${exhibitLink('booking','Text of commitments.')}</li></ul><h3>Photographs and case documents</h3><ul>
+  return `<h3>Course readings</h3><ul><li>Ha-Joon Chang. <em>Bad Samaritans</em>. Bloomsbury Press, 2008, pp. 21, 24–25. ${exhibitLink('chang','Publisher record.')}</li><li>Michał Kalecki. “Political Aspects of Full Employment.” <em>The Political Quarterly</em>, vol. 14, 1943, pp. 322–30. ${exhibitLink('kalecki','Article.')}</li></ul><h3>Photographs and case documents</h3><ul>
   <li>Geneson. Pokémon mystery pack listing photograph, item 127456406000. ${exhibitLink('mystery','eBay listing.')}</li>
   <li>BrandsMart USA. “40-Count Power Pack.” Product photograph. ${exhibitLink('power','Retail listing.')}</li>
   <li>McEvoy, Sophie. “New York sues Valve over loot boxes, alleges gambling law violations.” <em>GamesIndustry.biz</em>, 26 Feb. 2026. Revolution Case screenshot credited to Valve. ${exhibitLink('report','Article and image credit.')}</li>
@@ -63,5 +62,9 @@ function buyersAlternative(){
   return `<aside class="research"><h3>What makes walking away possible?</h3><p>Michał Kalecki argued that under full employment a boss has less leverage over a worker who can find another job. At this shelf, Pack B gives the collector somewhere else to spend the same money. That alternative gains force when both makers disclose the chance of a signature. If only one seller offers the item, the buyer can still decline, but only someone with access to the seller’s records can verify its claim.</p>${exhibitLink('kalecki','Kalecki, “Political Aspects of Full Employment,” section II')}</aside>`;
 }
 function beyondTheShelf(){
-  return `<section class="activity"><h2>Now imagine you’re booking a room</h2><p>Two hotels are available for the same night. You see one first. Is it a better match, or did its payment to the platform help move it up the list?</p><details class="case-reading"><summary>Who could check the ranking?</summary><p>In 2019, Booking.com committed to tell consumers when payments from an accommodation provider had influenced its position. A traveler can use that information to compare hotels. Checking whether the label appears whenever it should would require comparing the ranking rules and payment records with the results travelers actually saw.</p>${exhibitLink('booking','Booking.com commitments to the EU consumer protection network, “Ranking”')}</details><p class="finding">A platform can disclose how an offer reaches you and still decide which offer you see first. Across these markets, buyers gain leverage from usable alternatives. Regulators gain leverage when they can inspect how offers were produced and require a correction.</p></section>`;
+  return `<section class="activity"><h2>Who can check the rules behind an offer?</h2>
+    <p>A driver sees a fare on a phone and has seconds to accept. The number is plain enough. What the driver cannot see is how the platform counted waiting time or applied a promised bonus. At the review desk you needed two records for exactly this reason. The offer showed what someone was promised. The setting showed how the outcome was produced.</p>
+    <p>A platform that controls access to a market can require comparable terms before anyone commits. For a delivery offer, that could mean showing the base pay, which expenses fall to the driver, and what triggers the bonus. The UK loot-box audit shows why follow-through matters. All 81 games flagged in the January sample were still listed after the industry deadline. <a href="https://doi.org/10.1098/rsos.250704">Xiao and Lund, section 3.5</a></p>
+    <p>When the platform sets the pay formula itself, the platform’s own explanation is also a claim that needs checking. A public regulator with audit authority could compare the offer the driver saw, the rule in force for that trip, and the final payment, then require a remedy if they disagree. The same question applies to a surge price or a personalized insurance quote.</p>
+    <p class="finding">The question to take away from the shelf is also the one to ask of an algorithm: if the promise on my screen is wrong, who can find out, and who can make it right?</p></section>`;
 }

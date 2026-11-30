@@ -12,6 +12,8 @@
 .opening-line{display:block;font:400 clamp(29px,4.6vw,64px)/1.13 var(--serif);letter-spacing:-.018em;text-wrap:pretty}
 .opening-credit{display:block;margin-top:1.8rem;color:var(--muted);font:400 clamp(14px,1.6vw,19px)/1.45 var(--sans)}
 .opening-credit em{font-size:.8em}
+.opening-start{margin-top:2rem}
+.opening-page:focus-visible .opening-start{outline:3px solid var(--plum);outline-offset:4px}
 @media(prefers-reduced-motion:no-preference){
   .opening-copy{animation:opening-arrives .8s ease-out both}
   ::view-transition-old(root){animation:opening-leaves .32s ease-in both}
