@@ -1,5 +1,8 @@
 'use strict';
 const exhibitsLinks={
+  chang:'https://www.bloomsbury.com/us/bad-samaritans-9781596915985/',
+  kalecki:'https://doi.org/10.1111/j.1467-923X.1943.tb01016.x',
+  booking:'https://commission.europa.eu/system/files/2019-12/eu-wide_commitments_proposed_by_booking.com_.pdf',
   mystery:'https://www.ebay.com/itm/127456406000',
   power:'https://www.brandsmartusa.com/products/toys-scooters-drones-toys-games-puzzles-40-count-power-pack',
   report:'https://www.gamesindustry.biz/new-york-sues-valve-over-loot-boxes-alleges-gambling-law-violations',
@@ -42,10 +45,23 @@ function valveCase(){
   <small>This comparison examines the February complaint and March response. Both describe a party’s position in the dispute.</small></details></section>`;
 }
 function documentarySources(){
-  return `<h3>Photographs and case documents</h3><ul>
+  return `<h3>Course readings and the hotel ranking example</h3><ul><li>Ha-Joon Chang. <em>Bad Samaritans</em>. Bloomsbury Press, 2008, pp. 21, 24–25. ${exhibitLink('chang','Publisher record.')}</li><li>Michał Kalecki. “Political Aspects of Full Employment.” <em>The Political Quarterly</em>, vol. 14, 1943, pp. 322–30. ${exhibitLink('kalecki','Article.')}</li><li>Booking.com. Commitments to the EU Consumer Protection Cooperation network, 2019. ${exhibitLink('booking','Text of commitments.')}</li></ul><h3>Photographs and case documents</h3><ul>
   <li>Geneson. Pokémon mystery pack listing photograph, item 127456406000. ${exhibitLink('mystery','eBay listing.')}</li>
   <li>BrandsMart USA. “40-Count Power Pack.” Product photograph. ${exhibitLink('power','Retail listing.')}</li>
   <li>McEvoy, Sophie. “New York sues Valve over loot boxes, alleges gambling law violations.” <em>GamesIndustry.biz</em>, 26 Feb. 2026. Revolution Case screenshot credited to Valve. ${exhibitLink('report','Article and image credit.')}</li>
   <li>People of the State of New York v. Valve Corporation. Complaint, New York County Supreme Court, index 450952/2026, 25 Feb. 2026. Figures H and P reproduce Valve interfaces. ${exhibitLink('complaint','Filed complaint.')}</li>
   <li>Valve. “About the New York Attorney General lawsuit against Valve.” <em>Steam Support</em>, 10 Mar. 2026. ${exhibitLink('valve','Company statement.')}</li></ul>`;
+}
+
+function disclosureLimit(){
+  return `<aside class="research"><h3>Who chooses the five you see?</h3><p>In the experiment, the odds were accurate in both groups. The highlights still raised what people were willing to pay. A seller who earns money on each draw has a reason to put memorable wins beside the purchase button. Publishing the odds leaves that incentive, and the seller’s control of the screen, in place.</p><a href="https://doi.org/10.1016/j.jebo.2024.106755" target="_blank" rel="noopener noreferrer">Cordes et al., pp. 6–7, fig. 3</a></aside>`;
+}
+function ruleMaker(){
+  return `<aside class="research"><h3>Who can make a rule stick?</h3><p>Ha-Joon Chang shows how Britain protected its own industries while pressing weaker trading partners to open their markets. The imbalance lay in who could set terms for whom. On an app store, a buyer can ask a publisher for the missing odds. The store can make access to all its buyers depend on an answer. The UK audit shows what happens when listings stay available despite a disclosure commitment.</p>${exhibitLink('chang','Chang, Bad Samaritans, pp. 21, 24–25')}</aside>`;
+}
+function buyersAlternative(){
+  return `<aside class="research"><h3>What makes walking away possible?</h3><p>Michał Kalecki argued that under full employment a boss has less leverage over a worker who can find another job. At this shelf, Pack B gives the collector somewhere else to spend the same money. That alternative gains force when both makers disclose the chance of a signature. If only one seller offers the item, the buyer can still decline, but only someone with access to the seller’s records can verify its claim.</p>${exhibitLink('kalecki','Kalecki, “Political Aspects of Full Employment,” section II')}</aside>`;
+}
+function beyondTheShelf(){
+  return `<section class="activity"><h2>Now imagine you’re booking a room</h2><p>Two hotels are available for the same night. You see one first. Is it a better match, or did its payment to the platform help move it up the list?</p><details class="case-reading"><summary>Who could check the ranking?</summary><p>In 2019, Booking.com committed to tell consumers when payments from an accommodation provider had influenced its position. A traveler can use that information to compare hotels. Checking whether the label appears whenever it should would require comparing the ranking rules and payment records with the results travelers actually saw.</p>${exhibitLink('booking','Booking.com commitments to the EU consumer protection network, “Ranking”')}</details><p class="finding">A platform can disclose how an offer reaches you and still decide which offer you see first. Across these markets, buyers gain leverage from usable alternatives. Regulators gain leverage when they can inspect how offers were produced and require a correction.</p></section>`;
 }
