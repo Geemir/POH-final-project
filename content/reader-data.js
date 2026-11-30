@@ -13,17 +13,17 @@ const READER_DATA = {
           {
             "id": "a",
             "label": "Pack A",
-            "feedback": "A gives one number for two kinds of card. How many of the ten are signed?"
+            "feedback": "Pack A might be better. Its 1 in 10 counts two kinds of cards together: signed cards and unsigned foil cards. Until you know how many are signed, you can’t compare A with B’s 5 in 100."
           },
           {
             "id": "b",
             "label": "Pack B",
-            "feedback": "B gives a specific rate. Could A’s signed-card rate be higher than B’s?"
+            "feedback": "Pack B gives you a known chance: 1 in 20, or 5 in 100, are signed. A could contain fewer or more signed cards than that. B is easier to judge, but the wrappers alone can’t tell you which pack wins."
           },
           {
             "id": "unknown",
             "label": "I need the breakdown",
-            "feedback": "Yes. Both batch sheets below fit A’s wrapper."
+            "feedback": "Exactly. You already know B’s signed-card chance is 5 in 100. Ask the maker of A how many of its 10 special cards per 100 are signed. That one number would settle the comparison."
           }
         ],
         "labels": {
@@ -63,7 +63,8 @@ const READER_DATA = {
             "doi": "10.1556/2006.2026.00197",
             "locator": "Lo et al. 1042–43",
             "after": "Compare the two possible batches",
-            "text": "Researchers checked 50 packs bought in Hong Kong in October 2025. Ten gave some odds on the wrapper or through its links. Some grouped several rarities under one figure."
+            "text": "Researchers checked 50 packs bought in Hong Kong in October 2025. Ten gave some odds on the wrapper or through its links. Some grouped several rarities under one figure.",
+            "heading": "A seller can group different prizes under one number"
           }
         ]
       },
@@ -114,19 +115,22 @@ const READER_DATA = {
             "doi": "10.1017/bpp.2021.23",
             "locator": "Xiao et al., “Gaming the System” 590, 602, table 4",
             "after": "Compare the two paths",
-            "text": "In a 2020 sample of high-grossing mainland Chinese iPhone games, 91 offered paid boxes. Only five showed the examined box’s odds automatically on its purchase screen."
+            "text": "In a 2020 sample of high-grossing mainland Chinese iPhone games, 91 offered paid boxes. Only five showed the examined box’s odds automatically on its purchase screen.",
+            "heading": "Where the odds appear changes who can find them"
           },
           {
             "doi": "10.1016/j.jebo.2024.106755",
             "locator": "Cordes et al. 6–7, fig. 3",
             "after": "Reveal all 400 outcomes",
-            "text": "In an experiment, one group saw the full lottery odds. Another also saw the five highest outcomes from 400 draws and knew how they were chosen. That group’s average willingness to pay was 43% higher."
+            "text": "Cordes and colleagues showed UK participants the same monetary lotteries and full probabilities. People who also saw the five highest outcomes from 400 draws were willing to pay 43% more on average (p = .03). They knew the wins had been selected. This was a difference in the price people would pay; the experiment did not count purchases.",
+            "heading": "Seeing the best outcomes raised what people would pay"
           },
           {
             "doi": "10.1287/mnsc.2020.3748",
             "locator": "Chen et al. 4809",
             "after": "Who designed the offer?",
-            "text": "Before the reader arrives, the seller has already chosen a price and rules for duplicates. In a pricing model with a large catalog, a seller can charge for a no-duplicates guarantee and capture more of the gain."
+            "text": "Before the reader arrives, the seller has already chosen a price and rules for duplicates. In a pricing model with a large catalog, a seller can charge for a no-duplicates guarantee and capture more of the gain.",
+            "heading": "The seller also chooses the rules for duplicates"
           }
         ]
       },
@@ -156,21 +160,24 @@ const READER_DATA = {
         "digitalExhibits": [
           {
             "id": "A",
-            "item": "Archived public label",
-            "detail": "October offer, signed card: 5% per draw."
+            "item": "What the seller promised",
+            "detail": "The October product page advertised a 5% chance of the signed card.",
+            "metric": "5%"
           },
           {
             "id": "B",
-            "item": "Outcome tally",
-            "detail": "October sample: 8 signed cards in 400 outcomes."
+            "item": "What players received",
+            "detail": "Players recorded 8 signed cards in 400 October draws. That is 2% in this sample.",
+            "metric": "8 of 400"
           },
           {
             "id": "C",
-            "item": "Verified production configuration",
-            "detail": "Same October offer and item, active for the entire period: signed-card probability 2% per draw, with no conditional modifiers in this example."
+            "item": "What the system used",
+            "detail": "The verified October setting gave the same signed card a 2% chance on every draw.",
+            "metric": "2%"
           }
         ],
-        "question": "Which two exhibits establish a mismatch between the public claim and the active setting?",
+        "question": "You’re checking the October signed-card offer. Which two records let you prove that the seller used a different chance from the one it advertised?",
         "answer": [
           "A",
           "C"
@@ -190,19 +197,22 @@ const READER_DATA = {
             "doi": "10.1177/1461444818769694",
             "locator": "Nieborg and Poell 4285–86",
             "after": "Apply the shop rule",
-            "text": "App stores set conditions for reaching their users. A shop deciding whether a pack gets shelf space is our physical analogy."
+            "text": "App stores set conditions for reaching their users. A shop deciding whether a pack gets shelf space is our physical analogy.",
+            "heading": "A store can make disclosure a condition of sale"
           },
           {
             "doi": "10.1098/rsos.250704",
             "locator": "Xiao and Lund 13, 15, secs. 3.4–3.5",
             "after": "Who enforces a rule?",
-            "text": "In the July 2024 UK iPhone sample, seven of 81 games with paid boxes showed odds for every box found in an hour. All 81 games flagged for disclosure or declaration problems in an earlier January group were still listed at follow-up."
+            "text": "In the July 2024 UK iPhone sample, seven of 81 games with paid boxes showed odds for every box found in an hour. All 81 games flagged for disclosure or declaration problems in an earlier January group were still listed at follow-up.",
+            "heading": "A disclosure commitment can go unenforced"
           },
           {
             "doi": "10.1016/j.actpsy.2025.105490",
             "locator": "Xiao and Park 3",
             "after": "Compare the public claim and active setting",
-            "text": "South Korea’s Fair Trade Commission used company records in the MapleStory investigation. It announced its action in January 2024, before the new game disclosure law took effect in March. The October records on this desk are invented for the exercise."
+            "text": "South Korea’s Fair Trade Commission used company records in the MapleStory investigation. It announced its action in January 2024, before the new game disclosure law took effect in March. The October records on this desk are invented for the exercise.",
+            "heading": "Investigators can check records a buyer cannot see"
           }
         ]
       },
