@@ -136,5 +136,18 @@ window.addEventListener('message',event=>{
   const height=event.data.height;
   if(Number.isFinite(height))frame.style.height=Math.max(160,Math.min(900,height+4))+'px';
 });
-window.addEventListener('hashchange',()=>render(true));
+document.querySelector('#source-list').insertAdjacentHTML('beforeend',
+  '<h3>Opening story</h3><p>The opening paraphrases the museum’s account of illustrated tobacco cards and imagines a collector looking for a boxer. <a href="https://www.metmuseum.org/perspectives/on-the-ropes-vintage-boxing-cards-jefferson-r-burdick-collection">The Metropolitan Museum of Art, “Vintage Boxing Cards”</a>.</p>');
+window.addEventListener('hashchange',()=>{
+  const opening=!location.hash;
+  const changed=document.documentElement.classList.contains('at-opening')!==opening;
+  function showPage(){
+    document.documentElement.classList.toggle('at-opening',opening);
+    render(true);
+    if(opening) document.querySelector('.opening-page').focus({preventScroll:true});
+  }
+  if(changed && document.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    document.startViewTransition(showPage);
+  } else showPage();
+});
 render();
